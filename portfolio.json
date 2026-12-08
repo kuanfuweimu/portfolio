@@ -1,0 +1,242 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kuanfu Weimu",
+  "alternateName": "管付为模",
+  "jobTitle": [
+    "Art Director",
+    "Visual Director",
+    "Digital Media Artist",
+    "Media Artist",
+    "Audiovisual Artist"
+  ],
+  "description": "Kuanfu Weimu (管付为模) is an Art Director and Media Artist working across brand films, 3D motion, real-time visuals and audiovisual installations.",
+  "descriptionZh": "管付为模 Kuanfu Weimu 是艺术指导与媒体艺术家，创作涵盖品牌影像、3D 动态设计、实时视觉与视听装置。",
+  "url": "https://www.kuanfuweimu.com/",
+  "urlZh": "https://www.kuanfuweimu.com/zh/",
+  "email": "kuanfuweimu@outlook.com",
+  "workLocation": "China",
+  "sameAs": [
+    "https://www.kuanfuweimu.com/",
+    "https://x.com/kuanfuweimu",
+    "https://www.linkedin.com/in/kuanfuweimu/",
+    "https://www.instagram.com/kuanfuweimu/",
+    "https://github.com/kuanfuweimu",
+    "https://www.xiaohongshu.com/user/profile/5d15bb34000000001600591a",
+    "https://modularcommune.com/mizu-3-kuanfuweimu/"
+  ],
+  "knowsAbout": [
+    "Art Direction",
+    "Brand Visuals",
+    "Brand Films",
+    "Audiovisual Art",
+    "AV Live",
+    "Audiovisual Installations",
+    "TouchDesigner",
+    "3D Motion Graphics",
+    "Real-time Visuals",
+    "Sound Design",
+    "Generative Technologies",
+    "AI Video & Creative Technology"
+  ],
+  "experience": [
+    {
+      "period": "Sep 2026 – Present",
+      "organization": "Tripo AI by VAST",
+      "role": "Brand Creative Visual Designer",
+      "roleZh": "品牌创意设计师",
+      "location": "Hangzhou, China",
+      "url": "https://www.tripo3d.ai/"
+    },
+    {
+      "period": "Sep 2025 – Mar 2026",
+      "organization": "HOTO",
+      "organizationZh": "小猴工具",
+      "role": "Brand Visual Designer",
+      "roleZh": "品牌视觉设计师",
+      "location": "Shanghai, China",
+      "url": "https://hototools.com/"
+    },
+    {
+      "period": "Nov 2022 – Jun 2024",
+      "organization": "Sensory Atelier",
+      "organizationZh": "叁所",
+      "role": "Co-Founder",
+      "roleZh": "联合创始人",
+      "location": "Shanghai, China"
+    }
+  ],
+  "commercialWorks": [
+    {
+      "title": "DENZA N9 Flash-Charging Edition x Wang Leehom",
+      "date": "May 2026",
+      "client": "DENZA",
+      "format": "Brand TVC / Launch Film",
+      "role": ["Brand Visuals", "Motion Design"],
+      "url": "https://www.kuanfuweimu.com/commercial/denza-live-visual-direction/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/denza-live-visual-direction/"
+    },
+    {
+      "title": "Gradient Series Films",
+      "date": "Jun 2025 – Feb 2026",
+      "client": "Gradient",
+      "format": "Brand concept film series",
+      "role": ["Visual Direction", "Motion Design", "Editing", "Music Composition"],
+      "url": "https://www.kuanfuweimu.com/commercial/gradient-series-films/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/gradient-series-films/"
+    },
+    {
+      "title": "FADING / PERFECT ESCAPE",
+      "date": "Apr 2025",
+      "client": "UNK",
+      "format": "Commissioned music visual system",
+      "role": ["Music Visuals", "Live Visual System", "Motion Design"],
+      "url": "https://www.kuanfuweimu.com/commercial/unk-music-visual-direction/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/unk-music-visual-direction/"
+    },
+    {
+      "title": "THE MANAS",
+      "date": "Jan 2025",
+      "client": "THE MANAS",
+      "format": "Generative identity system",
+      "role": ["Brand Visual Identity", "Generative Visual System", "TouchDesigner"],
+      "url": "https://www.kuanfuweimu.com/commercial/the-manas/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/the-manas/"
+    },
+    {
+      "title": "ALL IN THEATRE",
+      "date": "Oct 2022",
+      "client": "ALL IN THEATRE",
+      "format": "Brand identity, web design and animation",
+      "role": ["Brand Visual Identity", "Web Design", "Motion Design"],
+      "url": "https://www.kuanfuweimu.com/commercial/all-in-theater/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/all-in-theater/"
+    },
+    {
+      "title": "WAMO Web3 Summer Fest",
+      "date": "Aug 2022",
+      "client": "WAMO",
+      "format": "Festival identity and key visual system",
+      "role": ["Brand Visual Identity", "Key Visual", "Graphic System"],
+      "url": "https://www.kuanfuweimu.com/commercial/wamo-web3-summer-fest/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/commercial/wamo-web3-summer-fest/"
+    }
+  ],
+  "artworks": [
+    {
+      "title": "FINAL SAMPLING: 8 SIGNALS",
+      "date": "Jun 2026",
+      "format": "Live visual performance",
+      "venue": "Power Station of Art, Shanghai",
+      "exhibition": "TECHNO WORLDS closing performance",
+      "role": ["Live Visual System", "Performance"],
+      "url": "https://www.kuanfuweimu.com/artworks/final-sampling-8-signals/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/final-sampling-8-signals/"
+    },
+    {
+      "title": "BOOLEAN_DOS",
+      "date": "May 2026",
+      "format": "Immersive audiovisual performance",
+      "venue": "UFO Terminal, Shanghai",
+      "collaborators": ["MIZU^3"],
+      "role": ["Artist", "Real-time Visual System", "Performance"],
+      "url": "https://www.kuanfuweimu.com/artworks/ufo-terminal/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/ufo-terminal/"
+    },
+    {
+      "title": "DATA MOSS",
+      "date": "Dec 2025",
+      "format": "Real-time audiovisual installation",
+      "venue": "PSEG Digital Hall, Pingshan Exhibition Gallery, Shenzhen",
+      "exhibition": "Digital Botanical Garden, 10th Shenzhen-Hong Kong Bi-City Biennale of Urbanism/Architecture",
+      "role": ["Artist", "Real-time Visual System"],
+      "url": "https://www.kuanfuweimu.com/artworks/data-moss/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/data-moss/"
+    },
+    {
+      "title": "MESH MATRIX",
+      "date": "Nov 2025",
+      "format": "Live audiovisual performance",
+      "venue": "Lafayette Arts Center, Shanghai",
+      "exhibition": "Sound and Vision II, ALIGHT ROOM",
+      "collaborators": ["MIZU^3"],
+      "role": ["Visual Direction", "Real-time Visual System", "Performance"],
+      "url": "https://www.kuanfuweimu.com/artworks/mesh-matrix/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/mesh-matrix/"
+    },
+    {
+      "title": "Galaxy Telecom / #SCI-FI ING",
+      "date": "2023 – 2024",
+      "format": "Interactive installation",
+      "venue": "Zhujiajiao Ancient Town, Shanghai / Water Lock Museum, Longyou, Zhejiang",
+      "collaborators": ["Sensory Atelier"],
+      "role": ["Co-creator", "Interactive System", "Real-time Visual"],
+      "url": "https://www.kuanfuweimu.com/artworks/galaxy-telecom-sci-fi-ing/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/galaxy-telecom-sci-fi-ing/"
+    },
+    {
+      "title": "Three-Body Immersive Art Exhibition",
+      "date": "Dec 2023",
+      "format": "Immersive exhibition",
+      "venue": "Eastern Suburbs Memory International Arts Center, Chengdu",
+      "exhibition": "Four-dimensional Space / The 647th Universe",
+      "collaborators": ["Sensory Atelier", "Joran"],
+      "role": ["Co-creator", "Interactive Media"],
+      "url": "https://www.kuanfuweimu.com/artworks/three-body-immersive-art-exhibition/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/three-body-immersive-art-exhibition/"
+    },
+    {
+      "title": "See, Seed, SeeDAO / Not About Money: Landing Meta",
+      "date": "Nov 2022",
+      "format": "Interactive exhibition installation",
+      "venue": "Sea World Culture and Arts Center, Shenzhen",
+      "exhibition": "Not About Money: Landing Meta",
+      "collaborators": ["SeeDAO", "Joran"],
+      "role": ["Kinect Interaction", "AI Video Editing", "On-site Installation"],
+      "url": "https://www.kuanfuweimu.com/artworks/not-about-money-landing-meta/",
+      "urlZh": "https://www.kuanfuweimu.com/zh/artworks/not-about-money-landing-meta/"
+    }
+  ],
+  "openSource": [
+    {
+      "name": "kuanfu-arena-ffgl",
+      "url": "https://github.com/kuanfuweimu/kuanfu-arena-ffgl",
+      "description": "Native FFGL 2.2 OpenGL 4.1 effects (ASCII Matrix, Halftone, Blob Track) for Resolume Arena on macOS & Windows"
+    },
+    {
+      "name": "campaign-identity",
+      "url": "https://github.com/kuanfuweimu/campaign-identity",
+      "description": "Cross-disciplinary Art Direction & Campaign Identity System skill (W3C DTCG tokens)"
+    },
+    {
+      "name": "avoid-ai-slop-design",
+      "url": "https://github.com/kuanfuweimu/avoid-ai-slop-design",
+      "description": "Agent skill to detect and eliminate common AI-generated web and UI design clichés"
+    },
+    {
+      "name": "strings-space",
+      "url": "https://github.com/kuanfuweimu/strings-space",
+      "description": "Generative spatial wire visuals with metallic materials, growth camera tracking, MIDI control and 4K export"
+    },
+    {
+      "name": "kuanfu-outliner-focus",
+      "url": "https://github.com/kuanfuweimu/kuanfu-outliner-focus",
+      "description": "Blender add-on to automatically reveal the active object in the Outliner"
+    },
+    {
+      "name": "win98-blob-tracker",
+      "url": "https://github.com/kuanfuweimu/win98-blob-tracker",
+      "description": "Win98-style blob tracking with retro liquid & bubble effects"
+    },
+    {
+      "name": "linkline",
+      "url": "https://github.com/kuanfuweimu/linkline",
+      "description": "FigJam-style connectors for Figma Design"
+    },
+    {
+      "name": "linkmark",
+      "url": "https://github.com/kuanfuweimu/linkmark",
+      "description": "Turn public links into editable bookmark cards in Figma Design"
+    }
+  ]
+}
